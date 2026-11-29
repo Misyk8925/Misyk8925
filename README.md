@@ -17,8 +17,6 @@
 
 ### 🧑‍💻 About me
 
-**Backend Developer** · Java / Spring Boot · Kotlin · Go
-
 - 🎓 Informatics student at **HTBLuVA St. Pölten** (3rd year)
 - 📍 Based in Lower Austria 🇦🇹
 - 🏗 I build backend systems that run in production: microservices, event-driven architectures, data import pipelines. I deploy them myself.
@@ -55,7 +53,5 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Misyk8925&theme=dark&hide_border=true&background=0d1117&ring=ff4f6d&fire=ff4f6d&currStreakLabel=ff4f6d" alt="GitHub streak"/>
-  <br/><br/>
-  <img src="https://ghchart.rshah.org/ff4f6d/Misyk8925" width="100%" alt="Contribution chart"/>
 </p>
 
