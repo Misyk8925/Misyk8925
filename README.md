@@ -1,4 +1,5 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4f6d,100:7b5cff&height=200&section=header&text=Hi%2C%20I%27m%20Michael%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20Java%20%2F%20Spring%20Boot%20%C2%B7%20Kotlin%20%C2%B7%20Go&descAlignY=58&descSize=18" width="100%"/>
+<h1 align="center">Hi, I'm Michael 👋</h1>
+<p align="center"><b>Backend Developer</b> · Java / Spring Boot · Kotlin · Go</p>
 
 <p align="center">
   <a href="https://github.com/Misyk8925">
@@ -37,7 +38,7 @@
 
 **Backend & frameworks**
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,quarkus,angular,nodejs&theme=dark" alt="Frameworks"/>
+  <img src="https://skillicons.dev/icons?i=spring,angular,nodejs&theme=dark" alt="Frameworks"/>
 </p>
 
 **Data & messaging**
@@ -53,7 +54,8 @@
 ### 📈 Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Misyk8925&bg_color=0d1117&color=ff4f6d&line=7b5cff&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity graph"/>
+  <img src="https://streak-stats.demolab.com?user=Misyk8925&theme=dark&hide_border=true&background=0d1117&ring=ff4f6d&fire=ff4f6d&currStreakLabel=ff4f6d" alt="GitHub streak"/>
+  <br/><br/>
+  <img src="https://ghchart.rshah.org/ff4f6d/Misyk8925" width="100%" alt="Contribution chart"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b5cff,100:ff4f6d&height=120&section=footer" width="100%"/>
