@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Michael 👋</h1>
+<h1 align="center">Hi, I'm Mykhailo 👋</h1>
 <p align="center"><b>Software Engineering</b> · Backend &amp; Distributed Systems</p>
 
 <p align="center">
@@ -17,13 +17,21 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 Informatics student at **HTBLuVA St. Pölten** (3rd year)
-- 📍 Based in Lower Austria 🇦🇹
-- 🏗 I build and deploy backend systems, including microservices, event-driven applications, and data import pipelines. I work across implementation, testing, deployment, and debugging.
+I'm Mykhailo, an Informatics student at **HTL St. Pölten**, based in Lower Austria.
 
-> 🔎 **Open to:** software engineering internships and part-time roles (up to 20 hours/week) in Austria or remote within DACH.
+I build software from idea to deployment, with a focus on backend
+and distributed systems. I enjoy figuring out how services communicate,
+how data moves, and what happens when something fails.
+
+My projects cover microservices, event-driven architectures, and data import pipelines.
+
+I use AI coding tools as part of my workflow and take responsibility
+for the design, verification, and operation of what I ship.
+
+> 🔎 I'm open to **software engineering internships and part-time opportunities**
+> (up to 20 h/week) in Austria or remote within DACH.
 >
-> 📍 Amstetten / St. Pölten / Vienna / remote
+> 📍 Amstetten · St. Pölten · Vienna · Remote
 
 <br clear="right"/>
 
