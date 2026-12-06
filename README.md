@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mykhailo 👋</h1>
+<h1 align="center">Hi, I'm Michael 👋</h1>
 <p align="center"><b>Software Engineering</b> · Backend &amp; Distributed Systems</p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ### 🧑‍💻 About me
 
-I'm Mykhailo, an Informatics student at **HTL St. Pölten**, based in Lower Austria.
+I'm Michael, an Informatics student at **HTL St. Pölten**, based in Lower Austria.
 
 I build software from idea to deployment, with a focus on backend
 and distributed systems. I enjoy figuring out how services communicate,
