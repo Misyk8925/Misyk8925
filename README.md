@@ -1,57 +1,23 @@
-<h1 align="center">Hi, I'm Michael 👋</h1>
-<p align="center"><b>Backend Developer</b> · Java / Spring Boot · Kotlin · Go</p>
+# Hi, I'm Michael 👋
 
-<p align="center">
-  <a href="https://github.com/Misyk8925">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4F6D&center=true&vCenter=true&width=600&lines=Backend+systems+that+run+in+production;Microservices+%26+event-driven+architectures;Data+import+pipelines;Deployed+by+myself+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
-</p>
+I'm an Informatics student at **HTL St. Pölten**, based in Lower Austria.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Misyk8925&style=for-the-badge&color=7b5cff&label=Profile+views" alt="Profile views"/>
-</p>
+I build and deploy software, with a focus on backend and distributed systems.
+I'm interested in how services communicate, how data moves through a system,
+and what happens when something fails.
 
----
+My projects cover microservices, event-driven architectures, and data import
+pipelines. I work across implementation, testing, deployment, and debugging.
 
-<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding"/>
+## Tools I work with
 
-### 🧑‍💻 About me
+- **Languages:** Java, Kotlin, Go, Python, TypeScript, JavaScript
+- **Backend & data:** Spring Boot, Node.js, Kafka, Redis, PostgreSQL, MySQL
+- **Deployment & tooling:** Docker, Linux, Nginx, GitHub Actions
 
-- 🎓 Informatics student at **HTBLuVA St. Pölten** (3rd year)
-- 📍 Based in Lower Austria 🇦🇹
-- 🏗 I build backend systems that run in production: microservices, event-driven architectures, data import pipelines. I deploy them myself.
+## Opportunities
 
-> 🔎 **Open to:** internships, part-time & working-student positions in backend development (Austria / DACH, on-site or remote)
->
-> 📅 **Available from:** now · 📍 Amstetten / St. Pölten / Vienna / remote
+I'm open to **software engineering internships and part-time roles**
+(up to 20 hours/week) in Austria or remote within DACH.
 
-<br clear="right"/>
-
-### 🛠 Tech stack
-
-**Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=java,kotlin,go,python,ts,js&theme=dark" alt="Languages"/>
-</p>
-
-**Backend & frameworks**
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,angular,nodejs&theme=dark" alt="Frameworks"/>
-</p>
-
-**Data & messaging**
-<p>
-  <img src="https://skillicons.dev/icons?i=kafka,redis,postgres,mysql&theme=dark" alt="Data"/>
-</p>
-
-**DevOps & tools**
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,nginx,githubactions,git,idea,vscode&theme=dark" alt="Tools"/>
-</p>
-
-### 📈 Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Misyk8925&theme=dark&hide_border=true&background=0d1117&ring=ff4f6d&fire=ff4f6d&currStreakLabel=ff4f6d" alt="GitHub streak"/>
-</p>
-
+📍 Amstetten · St. Pölten · Vienna · Remote
